@@ -631,6 +631,16 @@ width: 70%;
 }
 
 .main-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #dadada;
+    height: 406px;
+    width: 304px;
+    margin-bottom: 100px;
+    border-radius: 20px;
+    align-items: center;
+
     .procent {
       position: absolute;
       left: -2px;
@@ -658,15 +668,7 @@ width: 70%;
         color: #fff;
       }
     }
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    border: 2px solid #dadada;
-    height: 406px;
-    width: 304px;
-    margin-bottom: 100px;
-    border-radius: 20px;
-    align-items: center;
+
     
     .fully-description {
       padding: 10px 10px;
@@ -699,20 +701,32 @@ width: 70%;
         color: #aaa;
       }
     }
+    .favorite-btn {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    cursor: pointer;
 
+
+    }
     .div-sales2{
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 60px;
     }
-    .div-img:nth-child(1) {
+
+    .div-img:nth-child(even) {
+
+    }
+    .div-img {
       display: flex;
       justify-content: center;
       align-items: center;
       img {
         width: 75%;
         height: 100%;
+        object-fit: contain;
       }
       width: 100%;
       height: 200px;
@@ -720,3 +734,71 @@ width: 70%;
     }
   
   }
+
+
+.grid-cards {
+    display: grid;
+    padding-top: 50px;
+    margin-bottom: 100px;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: repeat(4, 304px);
+    gap: 20px;
+      .grid-card {
+        position: relative;
+        background: linear-gradient(#CCE0A0,#F7FFE5);
+        width: 304px;
+        height: 304px;
+        border-radius: 58px;
+        display: flex;
+        align-items: end;
+        
+        justify-content: end;
+        overflow: hidden;
+        p {
+          font-size: 30px;
+          font-weight: 500;
+          color: #383C5C;
+          position: absolute;
+          left: 30px;
+          top: 40px;
+        }
+      } 
+}
+
+.grid-cards:nth-child(2) {
+    display: grid;
+    padding-top: 50px;
+    margin-bottom: 100px;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: repeat(4, 304px);
+    gap: 20px;
+      .grid-card {
+        position: relative;
+        background: linear-gradient(#e0d2b9,#FFF8EB);
+        width: 304px;
+        height: 304px;
+        border-radius: 58px;
+        display: flex;
+        align-items: end;
+        
+        justify-content: end;
+        overflow: hidden;
+        p {
+          font-size: 30px;
+          font-weight: 500;
+          color: #383C5C;
+          position: absolute;
+          left: 30px;
+          top: 40px;
+        }
+      } 
+}
+
+
+
+
+
+
+
