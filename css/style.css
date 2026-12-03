@@ -536,7 +536,7 @@ button:active {
   font-size: 20px;
   align-items: center;
   justify-content: space-between;
-  width: 60%;
+  width: 66.7%;
 }
 .Discounts-zagalok h3::after {
   content: "Смотреть всё >";
@@ -700,7 +700,8 @@ button:active {
 }
 .grid-cards .grid-card {
   position: relative;
-  background: linear-gradient(#CCE0A0, #F7FFE5);
+  background: #F7FFE5;
+  border: 1px solid #CCE0A0;
   width: 304px;
   height: 304px;
   border-radius: 58px;
@@ -708,6 +709,12 @@ button:active {
   align-items: end;
   justify-content: end;
   overflow: hidden;
+  cursor: pointer;
+}
+.grid-cards .grid-card:hover {
+  border: 1px solid #aeff00;
+  cursor: pointer;
+  transform: scale(1.11);
 }
 .grid-cards .grid-card p {
   font-size: 30px;
@@ -718,7 +725,7 @@ button:active {
   top: 40px;
 }
 
-.grid-cards:nth-child(2) {
+.grid-cards2 {
   display: grid;
   padding-top: 50px;
   margin-bottom: 100px;
@@ -727,21 +734,148 @@ button:active {
   grid-template-columns: repeat(4, 304px);
   gap: 20px;
 }
-.grid-cards:nth-child(2) .grid-card {
+.grid-cards2 .grid-card {
   position: relative;
-  background: linear-gradient(#e0d2b9, #FFF8EB);
+  background: #FFF8EB;
+  border: 1px solid #FFE7B9;
   width: 304px;
   height: 304px;
   border-radius: 58px;
   display: flex;
   align-items: end;
+  cursor: pointer;
+  justify-content: end;
+  overflow: hidden;
+  cursor: pointer;
+}
+.grid-cards2 .grid-card:hover {
+  border: 2px solid #ffa600;
+  cursor: pointer;
+  transform: scale(1.11);
+}
+.grid-cards2 .grid-card p {
+  font-size: 30px;
+  font-weight: 500;
+  color: #774631;
+  position: absolute;
+  left: 30px;
+  top: 40px;
+}
+
+.grid-cards3 {
+  display: grid;
+  padding-top: 50px;
+  margin-bottom: 100px;
+  justify-content: center;
+  align-items: center;
+  grid-template-columns: repeat(4, 304px);
+  gap: 20px;
+}
+.grid-cards3 .grid-card {
+  position: relative;
+  background: linear-gradient(#EBEDFF, #EBEDFF);
+  border: 1px solid #C0C5F2;
+  width: 304px;
+  height: 304px;
+  border-radius: 58px;
+  display: flex;
+  align-items: end;
+  cursor: pointer;
   justify-content: end;
   overflow: hidden;
 }
-.grid-cards:nth-child(2) .grid-card p {
+.grid-cards3 .grid-card:hover {
+  border: 2px solid #6373ff;
+  cursor: pointer;
+  transform: scale(1.11);
+}
+.grid-cards3 .grid-card p {
   font-size: 30px;
   font-weight: 500;
   color: #383C5C;
+  position: absolute;
+  left: 30px;
+  top: 40px;
+}
+
+.grid-cards4 {
+  display: grid;
+  padding-top: 50px;
+  margin-bottom: 100px;
+  justify-content: center;
+  align-items: center;
+  grid-template-columns: repeat(4, 304px);
+  gap: 20px;
+}
+.grid-cards4 .grid-card {
+  position: relative;
+  background: #EBFDFF;
+  border: 1px solid #A3D0D6;
+  width: 304px;
+  height: 304px;
+  border-radius: 58px;
+  display: flex;
+  align-items: end;
+  cursor: pointer;
+  justify-content: end;
+  overflow: hidden;
+}
+.grid-cards4 .grid-card:hover {
+  border: 2px solid #c4f8ff;
+  cursor: pointer;
+  transform: scale(1.11);
+}
+.grid-cards4 .grid-card p {
+  font-size: 30px;
+  font-weight: 500;
+  color: #383C5C;
+  position: absolute;
+  left: 30px;
+  top: 40px;
+}
+
+.main-part90 {
+  margin-top: 100px;
+}
+
+.grid-cards-stock {
+  display: grid;
+  padding-top: 50px;
+  margin-bottom: 100px;
+  justify-content: center;
+  align-items: center;
+  grid-template-columns: repeat(4, 310px);
+  gap: 20px;
+}
+.grid-cards-stock .grid-card {
+  position: relative;
+  background: #CD5A7E;
+  height: 450px;
+  width: 100%;
+  border-radius: 58px;
+  display: flex;
+  align-items: end;
+  cursor: pointer;
+  justify-content: end;
+  overflow: hidden;
+}
+.grid-cards-stock .grid-card:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+}
+.grid-cards-stock .grid-card:nth-child(2) {
+  background-color: #FF594D;
+}
+.grid-cards-stock .grid-card:nth-child(3) {
+  background-color: #FFA68A;
+}
+.grid-cards-stock .grid-card:nth-child(4) {
+  background-color: #FFC425;
+}
+.grid-cards-stock .grid-card p {
+  font-size: 30px;
+  font-weight: 500;
+  color: #fff;
   position: absolute;
   left: 30px;
   top: 40px;
